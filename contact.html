@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kontak</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<!-- 
+Nama file      : contact.html
+Tanggal ngoding: 18 Desember 2025
+Kelas          : TI-1A
+Kelompok       : Individu
+Anggota        : Muhammad Rafly Farella
+Deskripsi      : Halaman kontak dan video perkenalan
+-->
+
+<body>
+
+<header>
+  <h1>Kontak</h1>
+  <nav>
+    <a href="home.html">Home</a>
+    <a href="about.html">Tentang</a>
+    <a href="materi/bab1.html">Materi</a>
+    <a href="contact.html" class="active">Kontak</a>
+  </nav>
+</header>
+<main class="fade-in">
+
+  <!-- FORM DI TENGAH -->
+  <section class="card contact-center">
+    <h2>Form Kontak</h2>
+    <p>
+      Silakan isi form di bawah ini untuk mengirim pesan atau saran
+      terkait website tutorial ini.
+    </p>
+
+    <form onsubmit="return validasiForm()">
+      <input type="text" id="nama" placeholder="Nama Lengkap">
+      <input type="email" id="email" placeholder="Email Aktif">
+      <textarea id="pesan" placeholder="Tulis pesan Anda"></textarea>
+      <button type="submit">Kirim Pesan</button>
+    </form>
+  </section>
+
+  <!-- VIDEO DI BAWAH -->
+  <section class="card contact-video">
+    <h2>Video Perkenalan</h2>
+    <p>
+      Video perkenalan pembuat website dan penjelasan singkat project.
+    </p>
+
+    <div class="video-wrapper">
+      <video controls>
+        <source src="video/perkenalan.mp4" type="video/mp4">
+        Browser Anda tidak mendukung video.
+      </video>
+    </div>
+  </section>
+
+</main>
+
+
+
+<footer>
+  <p>&copy; 2025 Muhammad Rafly Farella</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

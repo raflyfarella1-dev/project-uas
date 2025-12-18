@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bab 3 | JavaScript</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+
+<!-- 
+Nama file      : bab3.html
+Tanggal ngoding: 18 Desember 2025
+Kelas          : TI-1A
+Kelompok       : Individu
+Anggota        : Muhammad Rafly Farella
+Deskripsi      : Materi Bab 3 JavaScript
+-->
+
+<body>
+
+<header>
+  <h1>Bab 3: JavaScript</h1>
+  <nav>
+    <a href="../home.html">Home</a>
+    <a href="../about.html">Tentang</a>
+    <a href="bab1.html">Bab 1</a>
+    <a href="bab2.html">Bab 2</a>
+    <a href="bab3.html" class="active">Bab 3</a>
+    <a href="../contact.html">Kontak</a>
+  </nav>
+</header>
+
+<main class="fade-in">
+
+  <section class="card">
+    <h2>Sub Bab 3.1 – Variabel dan Tipe Data</h2>
+    <p>
+      Variabel digunakan untuk menyimpan data dalam JavaScript.
+      Beberapa tipe data yang sering digunakan adalah string, number, dan boolean.
+    </p>
+
+    <pre>
+let nama = "Rafly";
+let umur = 20;
+let mahasiswa = true;
+    </pre>
+  </section>
+
+  <section class="card">
+    <h2>Sub Bab 3.2 – Event dan DOM</h2>
+    <p>
+      DOM memungkinkan JavaScript berinteraksi dengan elemen HTML.
+      Event digunakan untuk merespon aksi pengguna.
+    </p>
+
+    <button onclick="alert('Tombol diklik!')">Klik Saya</button>
+
+    <pre>
+document.getElementById("btn")
+  .addEventListener("click", function() {
+    alert("Klik!");
+});
+    </pre>
+  </section>
+
+</main>
+
+<footer>
+  <p>&copy; 2025 Muhammad Rafly Farella</p>
+</footer>
+
+<script src="../script.js"></script>
+</body>
+</html>

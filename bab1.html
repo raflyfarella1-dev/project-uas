@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bab 1 | HTML</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+
+<!-- 
+Nama file      : bab1.html
+Tanggal ngoding: 18 Desember 2025
+Kelas          : TI-1A
+Kelompok       : Individu
+Anggota        : Muhammad Rafly Farella
+Deskripsi      : Materi Bab 1 Pengenalan HTML
+-->
+
+<body>
+
+<header>
+  <h1>Bab 1: Pengenalan HTML</h1>
+  <nav>
+    <a href="../home.html">Home</a>
+    <a href="../about.html">Tentang</a>
+    <a href="bab1.html" class="active">Bab 1</a>
+    <a href="bab2.html">Bab 2</a>
+    <a href="bab3.html">Bab 3</a>
+    <a href="../contact.html">Kontak</a>
+  </nav>
+</header>
+
+<main class="fade-in">
+
+  <!-- SUB BAB 1.1 -->
+  <section class="card">
+    <h2>Sub Bab 1.1 – Struktur Dokumen HTML</h2>
+    <p>
+      HTML (HyperText Markup Language) adalah bahasa markup yang digunakan
+      untuk membuat struktur halaman web. Setiap dokumen HTML memiliki
+      struktur dasar yang terdiri dari elemen html, head, dan body.
+    </p>
+
+    <button onclick="toggleCode()">Show / Hide Code</button>
+
+    <pre id="code">
+&lt;!DOCTYPE html&gt;
+&lt;html lang="id"&gt;
+&lt;head&gt;
+  &lt;meta charset="UTF-8"&gt;
+  &lt;title&gt;Judul Halaman&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  Konten halaman web
+&lt;/body&gt;
+&lt;/html&gt;
+    </pre>
+  </section>
+
+  <!-- SUB BAB 1.2 -->
+  <section class="card">
+    <h2>Sub Bab 1.2 – Elemen HTML Dasar</h2>
+    <p>
+      Elemen HTML digunakan untuk menampilkan berbagai jenis konten
+      seperti teks, link, gambar, dan daftar.
+    </p>
+
+    <ul>
+      <li><strong>&lt;h1&gt; – &lt;h6&gt;</strong> : Judul</li>
+      <li><strong>&lt;p&gt;</strong> : Paragraf</li>
+      <li><strong>&lt;a&gt;</strong> : Link</li>
+      <li><strong>&lt;img&gt;</strong> : Gambar</li>
+      <li><strong>&lt;ul&gt; &lt;li&gt;</strong> : Daftar</li>
+    </ul>
+
+    <pre>
+&lt;h1&gt;Judul Utama&lt;/h1&gt;
+&lt;p&gt;Ini paragraf&lt;/p&gt;
+&lt;a href="https://google.com"&gt;Link&lt;/a&gt;
+    </pre>
+  </section>
+
+</main>
+
+<footer>
+  <p>&copy; 2025 Muhammad Rafly Farella</p>
+</footer>
+
+<script src="../script.js"></script>
+</body>
+</html>

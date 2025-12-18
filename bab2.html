@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bab 2 | CSS</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+
+<!-- 
+Nama file      : bab2.html
+Tanggal ngoding: 18 Desember 2025
+Kelas          : TI-1A
+Kelompok       : Individu
+Anggota        : Muhammad Rafly Farella
+Deskripsi      : Materi Bab 2 CSS
+-->
+
+<body>
+
+<header>
+  <h1>Bab 2: CSS</h1>
+  <nav>
+    <a href="../home.html">Home</a>
+    <a href="../about.html">Tentang</a>
+    <a href="bab1.html">Bab 1</a>
+    <a href="bab2.html" class="active">Bab 2</a>
+    <a href="bab3.html">Bab 3</a>
+    <a href="../contact.html">Kontak</a>
+  </nav>
+</header>
+
+<main class="fade-in">
+
+  <section class="card">
+    <h2>Sub Bab 2.1 – Selektor CSS</h2>
+    <p>
+      Selektor CSS digunakan untuk memilih elemen HTML yang akan diberi gaya.
+      Contoh selektor meliputi selektor tag, class, dan id.
+    </p>
+
+    <button onclick="toggleCode()">Show / Hide Code</button>
+    <pre id="code">
+p {
+  color: blue;
+}
+
+.text-merah {
+  color: red;
+}
+
+#judul {
+  font-size: 24px;
+}
+    </pre>
+  </section>
+
+  <section class="card">
+    <h2>Sub Bab 2.2 – Layout CSS</h2>
+    <p>
+      Layout CSS digunakan untuk mengatur posisi elemen pada halaman web.
+      Teknik modern yang sering digunakan adalah Flexbox.
+    </p>
+
+    <pre>
+.container {
+  display: flex;
+  justify-content: space-between;
+}
+    </pre>
+  </section>
+
+</main>
+
+<footer>
+  <p>&copy; 2025 Muhammad Rafly Farella</p>
+</footer>
+
+<script src="../script.js"></script>
+</body>
+</html>
